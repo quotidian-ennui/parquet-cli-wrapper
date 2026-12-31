@@ -28,6 +28,6 @@ jobs:
           owner: ${{ github.repository_owner }}
           repositories: "${{ github.event.repository.name}}"
       - name: updatecli
-        uses: quotidian-ennui/actions-olio/default-updatecli@594c530bff74c556df0d55685dcce778c11b75c7 # v1.3.9
+        uses: quotidian-ennui/actions-olio/default-updatecli@d70bff7ef91b833feb8d2d760fb39bf4629e6d12 # v1.3.10
         with:
           token: ${{ steps.app-token.outputs.token }}
